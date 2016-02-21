@@ -8,7 +8,7 @@ Is our major testing specialist. Is highly skilled programmer (comparing to us a
 
 **Slack:** toha_the_coder
 
-### Andrey Krysiuk
+### Andrey Krysuk
 Is a desperate and rageful coder, almost a true Stormtrooper (he could be one if he wasn't so accurate). He may do impossible things as long as the deadline is approaching.
 
 **Trello:** stormcoder
