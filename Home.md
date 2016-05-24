@@ -14,7 +14,7 @@ Has joined us during sprint#2 of our debute project. Prooved herself as a relial
 
 **Trello:** katelevoshko
 
-**Slack:** stas180898
+**Slack:** unavailible
 
 
 ### Andrey Krysuk
